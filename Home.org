@@ -1,0 +1,13 @@
+Welcome to the autoCapitalize wiki!
+
+AutoCapitalize a jquery plugin which work with textarea, input etc. 
+
+How its work
+
+let suppose you have a text area and you want to capitalize first letter of first word and than first letter after full stop and space.
+
+
+Include javascript file in your page.
+
+Usage
+ $('#textarea1').autoCapitalize();
